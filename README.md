@@ -1,2 +1,2 @@
-FSDS_GenAI_AgenticAL Programm-M Nagappa
+FSDS_GenAI_AgenticAI Programm-M Nagappa
 Python_Juptyer
